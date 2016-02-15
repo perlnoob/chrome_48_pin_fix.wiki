@@ -1,4 +1,4 @@
-I got frustrated with chrome constantly dumping my pinned tabs so I made this simple little script to add a pinned_tab entry into chromes preference file if it doesn't exist.
+I got frustrated with chrome constantly dumping my pinned tabs so I made this simple little script to add a pinned_tab entry into chromes preference file if it doesn't exist. I only run this script in the random case that chrome dumps my pinned tabs which seems to happen on updates mostly.
 
 Make sure you edit the scripts two variables before running ($pref_file and @urls).
 
